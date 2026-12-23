@@ -1,1 +1,87 @@
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px;
+  text-align: center;
+}
 
+h1 {
+  color: red;
+  font-size: 35px;
+}
+
+p {
+  color: black;
+  font-size: 20px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: blue;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+}
+.student-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.student-card h2 {
+  color: #243b64;
+  font-size: 14px;
+}
+
+.student-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+.student-image {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px;
+}
+input {
+  display: block;
+  width: 80%;
+  max-width: 400px;
+  padding: 12px;
+  margin: 25px auto;
+  border: 1px solid hsla(0, 9%, 91%, 0.918);
+  border-radius: 8px;
+  font-size: 16px;
+}
+@media (max-width: 600px) {
+  .student-card {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .student-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input {
+    width: 85%;
+  }
+}
